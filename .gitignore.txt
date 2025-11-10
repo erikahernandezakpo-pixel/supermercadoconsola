@@ -1,0 +1,10 @@
+# Archivos de compilación
+bin/
+*.class
+
+# Configuración de IDEs
+.vscode/
+.idea/
+
+# Librerías externas
+*.jar
